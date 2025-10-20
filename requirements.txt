@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+numpy
+pandas
+tqdm
+scikit-learn
+matplotlib
+einops
+timm
+datasets
+accelerate
+huggingface-hub
